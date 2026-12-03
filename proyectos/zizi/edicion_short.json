@@ -1,0 +1,339 @@
+{
+ "slots": [
+  {
+   "in": 2.28,
+   "n": 118,
+   "nota": "",
+   "t": 0,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.12,
+   "n": 95,
+   "nota": "",
+   "t": 2.62,
+   "tipo": "toma",
+   "tr": "Fade"
+  },
+  {
+   "in": 4.0,
+   "n": 93,
+   "nota": "",
+   "t": 4.7,
+   "tipo": "toma",
+   "tr": "Corte",
+   "v": 2
+  },
+  {
+   "in": 9.6,
+   "n": 139,
+   "nota": "",
+   "t": 6.54,
+   "tipo": "toma",
+   "tr": "Fade"
+  },
+  {
+   "in": 1.47,
+   "n": 147,
+   "nota": "",
+   "t": 9.31,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.0,
+   "n": 136,
+   "nota": "",
+   "t": 11.41,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 3.93,
+   "n": 138,
+   "nota": "",
+   "t": 13.01,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.0,
+   "n": 137,
+   "nota": "",
+   "t": 14.71,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 2.17,
+   "n": 144,
+   "nota": "",
+   "t": 16.32,
+   "tipo": "toma",
+   "tr": "Fade"
+  },
+  {
+   "in": 0.0,
+   "n": 109,
+   "nota": "",
+   "t": 19.16,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 6.0,
+   "n": 112,
+   "nota": "",
+   "t": 19.86,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 5.0,
+   "n": 110,
+   "nota": "",
+   "t": 20.56,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 7.83,
+   "n": 64,
+   "nota": "",
+   "t": 21.16,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 1.5,
+   "n": 66,
+   "nota": "",
+   "t": 21.86,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 1.0,
+   "n": 56,
+   "nota": "",
+   "t": 22.56,
+   "tipo": "toma",
+   "tr": "Corte",
+   "v": 2
+  },
+  {
+   "in": 1.09,
+   "n": 27,
+   "nota": "",
+   "t": 25.15,
+   "tipo": "toma",
+   "tr": "Fade"
+  },
+  {
+   "in": 1.0,
+   "n": 50,
+   "nota": "",
+   "t": 27.06,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.6,
+   "n": 44,
+   "nota": "",
+   "t": 28.26,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.6,
+   "n": 43,
+   "nota": "",
+   "t": 29.06,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.5,
+   "n": 123,
+   "nota": "",
+   "t": 29.86,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.3,
+   "n": 49,
+   "nota": "",
+   "t": 30.66,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.0,
+   "n": 68,
+   "nota": "",
+   "t": 31.56,
+   "tipo": "toma",
+   "tr": "Corte",
+   "v": 1.5
+  },
+  {
+   "in": 0.5,
+   "n": 126,
+   "nota": "",
+   "t": 32.56,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.0,
+   "n": 135,
+   "nota": "",
+   "t": 33.56,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 3.04,
+   "n": 145,
+   "nota": "",
+   "t": 36.05,
+   "tipo": "toma",
+   "tr": "Fade",
+   "v": 0.8
+  },
+  {
+   "in": 0.69,
+   "n": 142,
+   "nota": "",
+   "t": 38.2,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "t": 40.0,
+   "tipo": "toma",
+   "n": 140,
+   "in": 0.5,
+   "tr": "Corte",
+   "nota": ""
+  },
+  {
+   "in": 0.0,
+   "n": 149,
+   "nota": "",
+   "t": 41.6,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.0,
+   "n": 143,
+   "nota": "",
+   "t": 43.1,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 3.15,
+   "n": 4,
+   "nota": "",
+   "t": 44.78,
+   "tipo": "toma",
+   "tr": "Fade",
+   "v": 2
+  },
+  {
+   "in": 3.0,
+   "n": 24,
+   "nota": "",
+   "t": 45.6,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 2.0,
+   "n": 65,
+   "nota": "",
+   "t": 46.2,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 1.0,
+   "n": 7,
+   "nota": "",
+   "t": 46.8,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 5.58,
+   "n": 8,
+   "nota": "",
+   "t": 47.5,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.2,
+   "n": 148,
+   "nota": "",
+   "t": 49.1,
+   "tipo": "toma",
+   "tr": "Corte",
+   "v": 0.8
+  },
+  {
+   "in": 1.25,
+   "n": 127,
+   "nota": "",
+   "t": 50.41,
+   "tipo": "toma",
+   "tr": "Fade"
+  },
+  {
+   "in": 0.5,
+   "n": 122,
+   "nota": "",
+   "t": 51.05,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 0.5,
+   "n": 128,
+   "nota": "",
+   "t": 51.85,
+   "tipo": "toma",
+   "tr": "Corte"
+  },
+  {
+   "in": 7.37,
+   "n": 1,
+   "nota": "",
+   "t": 52.75,
+   "tipo": "toma",
+   "tr": "Corte",
+   "v": 1.5
+  },
+  {
+   "in": 0,
+   "n": null,
+   "nota": "",
+   "t": 54.7,
+   "tipo": "placa",
+   "tr": "CrossZoom"
+  }
+ ],
+ "fx": {
+  "grano": true,
+  "look": "calido",
+  "musica": "glaciers",
+  "vineta": true,
+  "voz": "carlos"
+ },
+ "notas": "Short < 60 s derivado de la dinámica (tools_local/build_short.py)"
+}

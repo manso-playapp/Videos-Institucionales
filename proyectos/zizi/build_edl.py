@@ -66,10 +66,17 @@ END = 95.2
 # Edición hecha por el estudio en el artefacto (doc selecciones/horizontal → edicion_horizontal.json): si existe, manda sobre S.
 # Ahí "in" es el punto de la fuente que se ve en el corte t (sin contar el solape de la transición).
 UHD = bool(os.environ.get("ZIZI_4K"))
-DIN = os.environ.get("ZIZI_VERSION", "") == "dinamica"     # versión corta y dinámica: Carlos a ritmo natural (1:15) + ráfagas
+SHORT = os.environ.get("ZIZI_VERSION", "") == "short"          # short vertical < 60 s: la dinámica con frases quitadas (tools_local/build_short.py)
+DIN = os.environ.get("ZIZI_VERSION", "") in ("dinamica", "short")     # versión corta y dinámica: Carlos a ritmo natural (1:15) + ráfagas
 VER = os.environ.get("ZIZI_VERSION", "")                     # "" = edición larga del estudio · "dinamica" · "emocional"
-EDIC = AQUI / {"dinamica": "edicion_dinamica.json", "emocional": "edicion_emocional.json"}.get(VER, "edicion_horizontal.json")
+EDIC = AQUI / {"dinamica": "edicion_dinamica.json", "emocional": "edicion_emocional.json", "short": "edicion_short.json"}.get(VER, "edicion_horizontal.json")
 if DIN: END = 79.4; VO = "media/audio/vo_carlos_c.wav"
+if SHORT:
+    _ms = json.load(open(AQUI / "mapa_short.json")); END = _ms["end"]; VO = "media/audio/vo_short.wav"
+    def RSHORT(t):          # tiempo de la dinámica -> tiempo del short (None si cae en una frase que se quitó)
+        for a, b, n in _ms["tramos"]:
+            if a - _ms["gap"] / 2 - 0.6 <= t <= b: return round(max(0.3, n + (t - a)), 2)
+        return None
 # Emocional (25-11): el audio es la mezcla final que armó Javier (locución de Lara + música); no se le suma música ni ducking.
 EMO = VER == "emocional"
 if EMO:
@@ -228,6 +235,11 @@ def build(vertical):
             frase(75.9, 2.7, [L("Construir", 54, 0, **lead), L("relaciones", 220, 0.5, mayus=True), L("que perduren", 104, 1.45, peso=500, mayus=True, punto=True)]),
             frase(81.4, 4.4, [L("ZIZI es la gente", 176, 0, mayus=True, punto=True), L("Construimos cultura de trabajo", 58, 1.75, **lead)]),
         ]
+    if SHORT:                                           # los textos siguen a su frase; los de frases quitadas no van
+        ov = [dict(o, start=RSHORT(o["start"])) for o in ov if RSHORT(o["start"]) is not None]
+        for a_, b_ in zip(ov, ov[1:]):
+            if a_["template"] == "frase" and b_["template"] == "frase" and a_["start"] + a_["dur"] > b_["start"] - 0.1:
+                a_["dur"] = round(b_["start"] - a_["start"] - 0.1, 2); a_["params"] = dict(a_["params"], dur=a_["dur"])
     if EMO:
         for o in ov: o["start"] = REMAP(o["start"])
         for a_, b_ in zip(ov, ov[1:]):                 # la mezcla nueva tiene pausas más cortas: ningún texto pisa al siguiente
@@ -252,7 +264,7 @@ def build(vertical):
         "encode": {"crf": 17, "preset": "medium", "maxrate": "60M"} if UHD else {"crf": 16, "preset": "slow", "maxrate": "30M"},
     }
     if vertical and os.environ.get("ZIZI_SUBS"):   # subtítulos de la locución: solo si se piden (27-11: al estudio no le gustaron)
-        edl["subtitles"] = {"src": "media/audio/vo_carlos_c.srt" if DIN else "media/audio/mezcla_javier_v2.srt" if EMO else "locucion_a2.srt", "offset": 0.0, "style": "subtitulo", "size": 25, "y": 800}
+        edl["subtitles"] = {"src": "media/audio/vo_short.srt" if SHORT else "media/audio/vo_carlos_c.srt" if DIN else "media/audio/mezcla_javier_v2.srt" if EMO else "locucion_a2.srt", "offset": 0.0, "style": "subtitulo", "size": 25, "y": 800}
     return edl
 
 if __name__ == "__main__":

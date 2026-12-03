@@ -1,0 +1,1108 @@
+{
+  "output": "entregas/ZIZI_Institucional_16x9_short.mp4",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 29.97
+  },
+  "grade": {
+    "lut": "assets/luts/estudio_calido.cube",
+    "saturation": 1.05,
+    "temperature": 0.06,
+    "grain": 3,
+    "vignette": true
+  },
+  "fade": {
+    "in": 1.0,
+    "out": 1.6,
+    "color": "black"
+  },
+  "clips": [
+    {
+      "src": "media/tomas/DJI_20261019123435_0564_D.MP4",
+      "in": 2.28,
+      "dur": 2.87,
+      "grade": {
+        "levels": {
+          "black": 0.0269,
+          "white": 0.8914,
+          "wb": [
+            0.9731,
+            1.0,
+            1.0108
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/DJI_20261019121707_0541_D.MP4",
+      "in": 0.0,
+      "dur": 2.33,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.8626,
+          "wb": [
+            0.9848,
+            1.0,
+            0.9917
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      },
+      "transition_in": {
+        "type": "gl:Fade",
+        "dur": 0.5,
+        "ease": "cubic-in-out"
+      }
+    },
+    {
+      "src": "media/tomas/DJI_20261019121534_0539_D.MP4",
+      "in": 4.0,
+      "dur": 2.07,
+      "speed": 2.0,
+      "grade": {
+        "levels": {
+          "black": 0.0158,
+          "white": 0.9045,
+          "wb": [
+            0.9988,
+            1.0,
+            0.9891
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2247.MOV",
+      "in": 9.37,
+      "dur": 3.0,
+      "grade": {
+        "levels": {
+          "black": 0.009,
+          "white": 0.9614,
+          "wb": [
+            1.0261,
+            1.0,
+            0.9635
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      },
+      "transition_in": {
+        "type": "gl:Fade",
+        "dur": 0.46,
+        "ease": "cubic-in-out"
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2255.MP4",
+      "in": 1.47,
+      "dur": 2.1,
+      "grade": {
+        "levels": {
+          "black": 0.0171,
+          "white": 0.969,
+          "wb": [
+            1.0142,
+            1.0,
+            0.9604
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2244.MOV",
+      "in": 0.0,
+      "dur": 1.6,
+      "grade": {
+        "levels": {
+          "black": 0.0189,
+          "white": 0.9632,
+          "wb": [
+            1.0199,
+            1.0,
+            0.9648
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2246.MOV",
+      "in": 3.93,
+      "dur": 1.7,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.973,
+          "wb": [
+            1.0114,
+            1.0,
+            0.9882
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2245.MP4",
+      "in": 0.0,
+      "dur": 1.77,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.9653,
+          "wb": [
+            1.0136,
+            1.0,
+            0.9507
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2252.MOV",
+      "in": 2.01,
+      "dur": 3.0,
+      "grade": {
+        "levels": {
+          "black": 0.0614,
+          "white": 0.9511,
+          "wb": [
+            1.0415,
+            1.0,
+            0.9682
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.88
+      },
+      "transition_in": {
+        "type": "gl:Fade",
+        "dur": 0.32,
+        "ease": "cubic-in-out"
+      }
+    },
+    {
+      "src": "media/tomas/DJI_20261019122918_0555_D.MP4",
+      "in": 0.0,
+      "dur": 0.7,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.916,
+          "wb": [
+            0.9994,
+            1.0,
+            0.9805
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 1.08
+      }
+    },
+    {
+      "src": "media/tomas/DJI_20261019123146_0558_D.MP4",
+      "in": 6.0,
+      "dur": 0.7,
+      "grade": {
+        "levels": {
+          "black": 0.005,
+          "white": 0.9412,
+          "wb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/DJI_20261019123009_0556_D.MP4",
+      "in": 5.0,
+      "dur": 0.6,
+      "grade": {
+        "levels": {
+          "black": 0.0554,
+          "white": 0.891,
+          "wb": [
+            0.9677,
+            1.0,
+            0.9926
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/30-10/DJI_20261030121345_0674_D.MP4",
+      "in": 7.83,
+      "dur": 0.7,
+      "grade": {
+        "levels": {
+          "black": 0.0412,
+          "white": 0.8997,
+          "wb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/30-10/DJI_20261030121438_0676_D.MP4",
+      "in": 1.5,
+      "dur": 0.7,
+      "grade": {
+        "levels": {
+          "black": 0.0607,
+          "white": 0.9226,
+          "wb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/30-10/DJI_20261030120932_0666_D.MP4",
+      "in": 1.0,
+      "dur": 2.84,
+      "speed": 2.0,
+      "grade": {
+        "levels": {
+          "black": 0.0264,
+          "white": 0.9174,
+          "wb": [
+            0.9977,
+            1.0,
+            0.9841
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/27-10/DJI_20261027094918_0628_D.MP4",
+      "in": 0.84,
+      "dur": 2.16,
+      "grade": {
+        "levels": {
+          "black": 0.0025,
+          "white": 0.8876,
+          "wb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 1.14
+      },
+      "transition_in": {
+        "type": "gl:Fade",
+        "dur": 0.5,
+        "ease": "cubic-in-out"
+      }
+    },
+    {
+      "src": "media/tomas/27-10/IMG_3395.MP4",
+      "in": 1.0,
+      "dur": 1.2,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.9405,
+          "wb": [
+            1.0231,
+            1.0,
+            0.9835
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/27-10/IMG_3389.MP4",
+      "in": 0.6,
+      "dur": 0.8,
+      "grade": {
+        "levels": {
+          "black": 0.011,
+          "white": 0.9842,
+          "wb": [
+            1.022,
+            1.0,
+            0.9799
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/27-10/IMG_3388.MP4",
+      "in": 0.6,
+      "dur": 0.8,
+      "grade": {
+        "levels": {
+          "black": 0.0269,
+          "white": 0.9903,
+          "wb": [
+            1.0026,
+            1.0,
+            1.0084
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2231.MP4",
+      "in": 0.5,
+      "dur": 0.8,
+      "grade": {
+        "levels": {
+          "black": 0.0155,
+          "white": 0.9538,
+          "wb": [
+            1.0046,
+            1.0,
+            1.006
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/27-10/IMG_3394.MP4",
+      "in": 0.3,
+      "dur": 0.9,
+      "grade": {
+        "levels": {
+          "black": 0.0505,
+          "white": 0.9771,
+          "wb": [
+            1.0149,
+            1.0,
+            1.0058
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/30-10/DJI_20261030121654_0678_D.MP4",
+      "in": 0.0,
+      "dur": 1.0,
+      "speed": 1.5,
+      "grade": {
+        "levels": {
+          "black": 0.0486,
+          "white": 0.9375,
+          "wb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 1.19
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2234.MP4",
+      "in": 0.5,
+      "dur": 1.0,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.9713,
+          "wb": [
+            1.0286,
+            1.0,
+            0.9858
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.86
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2243.MP4",
+      "in": 0.0,
+      "dur": 2.74,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.9791,
+          "wb": [
+            1.022,
+            1.0,
+            0.9876
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2253.MOV",
+      "in": 2.84,
+      "dur": 2.4,
+      "speed": 0.8,
+      "grade": {
+        "levels": {
+          "black": 0.0006,
+          "white": 0.9618,
+          "wb": [
+            1.0175,
+            1.0,
+            0.9888
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      },
+      "transition_in": {
+        "type": "gl:Fade",
+        "dur": 0.5,
+        "ease": "cubic-in-out"
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2250.MP4",
+      "in": 0.69,
+      "dur": 1.8,
+      "grade": {
+        "levels": {
+          "black": 0.013,
+          "white": 0.9544,
+          "wb": [
+            1.0094,
+            1.0,
+            0.9781
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2248.MP4",
+      "in": 0.5,
+      "dur": 1.6,
+      "grade": {
+        "levels": {
+          "black": 0.0273,
+          "white": 0.9621,
+          "wb": [
+            1.0174,
+            1.0,
+            0.9844
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.9
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2257.MP4",
+      "in": 0.0,
+      "dur": 1.5,
+      "grade": {
+        "levels": {
+          "black": 0.0147,
+          "white": 0.9651,
+          "wb": [
+            1.0241,
+            1.0,
+            0.9625
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2251.MOV",
+      "in": 0.0,
+      "dur": 1.93,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.9785,
+          "wb": [
+            1.0075,
+            1.0,
+            0.9853
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.88
+      }
+    },
+    {
+      "src": "media/tomas/14-11/DJI_20250508094327_0724_D.MP4",
+      "in": 2.65,
+      "dur": 1.07,
+      "speed": 2.0,
+      "grade": {
+        "levels": {
+          "black": 0.016,
+          "white": 0.9225,
+          "wb": [
+            1.0377,
+            1.0,
+            0.9711
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 1.11
+      },
+      "transition_in": {
+        "type": "gl:Fade",
+        "dur": 0.5,
+        "ease": "cubic-in-out"
+      }
+    },
+    {
+      "src": "media/tomas/27-10/DJI_20261027094706_0625_D.MP4",
+      "in": 3.0,
+      "dur": 0.6,
+      "grade": {
+        "levels": {
+          "black": 0.0602,
+          "white": 0.8926,
+          "wb": [
+            0.9849,
+            1.0,
+            0.9863
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 1.11
+      }
+    },
+    {
+      "src": "media/tomas/30-10/DJI_20261030121425_0675_D.MP4",
+      "in": 2.0,
+      "dur": 0.6,
+      "grade": {
+        "levels": {
+          "black": 0.0328,
+          "white": 0.902,
+          "wb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/14-11/DJI_20250508094534_0727_D.MP4",
+      "in": 1.0,
+      "dur": 0.7,
+      "grade": {
+        "levels": {
+          "black": 0.0288,
+          "white": 0.9165,
+          "wb": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 1.18
+      }
+    },
+    {
+      "src": "media/tomas/14-11/DJI_20250508094550_0728_D.MP4",
+      "in": 5.58,
+      "dur": 1.6,
+      "grade": {
+        "levels": {
+          "black": 0.0154,
+          "white": 0.9138,
+          "wb": [
+            1.0529,
+            1.0,
+            0.9831
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 1.09
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2256.MP4",
+      "in": 0.2,
+      "dur": 1.56,
+      "speed": 0.8,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.9717,
+          "wb": [
+            1.0137,
+            1.0,
+            0.9594
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.91
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2235.MP4",
+      "in": 1.0,
+      "dur": 0.89,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.9691,
+          "wb": [
+            1.0057,
+            1.0,
+            1.0143
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      },
+      "transition_in": {
+        "type": "gl:Fade",
+        "dur": 0.5,
+        "ease": "cubic-in-out"
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2230.MP4",
+      "in": 0.5,
+      "dur": 0.8,
+      "grade": {
+        "levels": {
+          "black": 0.1,
+          "white": 0.9746,
+          "wb": [
+            0.994,
+            1.0,
+            1.0142
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        }
+      }
+    },
+    {
+      "src": "media/tomas/IMG_2236.MP4",
+      "in": 0.5,
+      "dur": 0.9,
+      "grade": {
+        "levels": {
+          "black": 0.0,
+          "white": 0.9861,
+          "wb": [
+            0.9915,
+            1.0,
+            1.0094
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 0.84
+      }
+    },
+    {
+      "src": "media/tomas/14-11/DJI_20250508094220_0721_D.MP4",
+      "in": 7.37,
+      "dur": 2.3,
+      "speed": 1.5,
+      "grade": {
+        "levels": {
+          "black": 0.011,
+          "white": 0.9595,
+          "wb": [
+            1.0395,
+            1.0,
+            0.9747
+          ],
+          "omin": 0.0,
+          "omax": 1.0
+        },
+        "gamma": 1.24
+      }
+    },
+    {
+      "src": "render/cierre_zizi.mov",
+      "in": 0,
+      "dur": 4.55,
+      "global_grade": false,
+      "transition_in": {
+        "type": "gl:CrossZoom",
+        "dur": 0.7,
+        "ease": "cubic-in-out"
+      }
+    }
+  ],
+  "texts": [],
+  "overlays": [
+    {
+      "template": "lugar",
+      "params": {
+        "lugar": "Santa Fe",
+        "pais": "Argentina",
+        "acento": "#FDB913",
+        "dur": 3.2,
+        "size": 78,
+        "x": 150,
+        "y": 130
+      },
+      "start": 0.3,
+      "dur": 3.2
+    },
+    {
+      "template": "frase",
+      "params": {
+        "lineas": [
+          {
+            "texto": "Cada proyecto tiene un",
+            "size": 54,
+            "fuente": "texto",
+            "t": 0,
+            "peso": 300
+          },
+          {
+            "texto": "comienzo",
+            "size": 240,
+            "fuente": "display",
+            "t": 1.6,
+            "mayus": true,
+            "punto": true
+          }
+        ],
+        "dur": 3.4,
+        "acento": "#FDB913",
+        "align": "left",
+        "x": 150,
+        "y": 520
+      },
+      "start": 0.3,
+      "dur": 3.4
+    },
+    {
+      "template": "frase",
+      "params": {
+        "lineas": [
+          {
+            "texto": "Antes de hablar de estructuras,",
+            "size": 50,
+            "fuente": "texto",
+            "t": 0,
+            "peso": 300
+          },
+          {
+            "texto": "hablamos de",
+            "size": 104,
+            "fuente": "display",
+            "t": 1.3,
+            "peso": 500,
+            "mayus": true
+          },
+          {
+            "texto": "proyectos",
+            "size": 220,
+            "fuente": "display",
+            "t": 2.3,
+            "mayus": true,
+            "punto": true
+          }
+        ],
+        "dur": 3.2,
+        "acento": "#FDB913",
+        "align": "left",
+        "x": 150,
+        "y": 520
+      },
+      "start": 8.11,
+      "dur": 3.2
+    },
+    {
+      "template": "dato",
+      "params": {
+        "valor": "46",
+        "prefijo": "+",
+        "etiqueta": "años de experiencia",
+        "acento": "#FDB913",
+        "y": 330,
+        "x": 150
+      },
+      "start": 17.16,
+      "dur": 2.3
+    },
+    {
+      "template": "frase",
+      "params": {
+        "lineas": [
+          {
+            "texto": "conocimiento",
+            "size": 150,
+            "fuente": "display",
+            "t": 0,
+            "mayus": true
+          },
+          {
+            "texto": "y tecnología",
+            "size": 150,
+            "fuente": "display",
+            "t": 0.75,
+            "mayus": true,
+            "punto": true,
+            "color": "acento"
+          }
+        ],
+        "dur": 2.6,
+        "acento": "#FDB913",
+        "align": "left",
+        "x": 150,
+        "y": 520
+      },
+      "start": 19.41,
+      "dur": 2.6
+    },
+    {
+      "template": "frase",
+      "params": {
+        "lineas": [
+          {
+            "texto": "Nuestra gente",
+            "size": 118,
+            "fuente": "display",
+            "t": 0,
+            "mayus": true,
+            "punto": true
+          },
+          {
+            "texto": "Nuestros proveedores",
+            "size": 118,
+            "fuente": "display",
+            "t": 2.0,
+            "mayus": true,
+            "punto": true
+          },
+          {
+            "texto": "Nuestros clientes",
+            "size": 118,
+            "fuente": "display",
+            "t": 4.1,
+            "mayus": true,
+            "punto": true
+          }
+        ],
+        "dur": 5.4,
+        "acento": "#FDB913",
+        "align": "left",
+        "x": 150,
+        "y": 520
+      },
+      "start": 30.46,
+      "dur": 5.4
+    },
+    {
+      "template": "frase",
+      "params": {
+        "lineas": [
+          {
+            "texto": "Responsabilidad",
+            "size": 128,
+            "fuente": "display",
+            "t": 0,
+            "mayus": true,
+            "punto": true
+          },
+          {
+            "texto": "Cercanía",
+            "size": 128,
+            "fuente": "display",
+            "t": 1.45,
+            "mayus": true,
+            "punto": true
+          },
+          {
+            "texto": "Compromiso",
+            "size": 128,
+            "fuente": "display",
+            "t": 3.4,
+            "mayus": true,
+            "punto": true,
+            "color": "acento"
+          }
+        ],
+        "dur": 4.6,
+        "acento": "#FDB913",
+        "align": "left",
+        "x": 150,
+        "y": 520
+      },
+      "start": 40.1,
+      "dur": 4.6
+    },
+    {
+      "template": "frase",
+      "params": {
+        "lineas": [
+          {
+            "texto": "Construir",
+            "size": 54,
+            "fuente": "texto",
+            "t": 0,
+            "peso": 300
+          },
+          {
+            "texto": "relaciones",
+            "size": 220,
+            "fuente": "display",
+            "t": 0.6,
+            "mayus": true
+          },
+          {
+            "texto": "que perduren",
+            "size": 104,
+            "fuente": "display",
+            "t": 1.25,
+            "peso": 500,
+            "mayus": true,
+            "punto": true
+          }
+        ],
+        "dur": 2.15,
+        "acento": "#FDB913",
+        "align": "left",
+        "x": 150,
+        "y": 520
+      },
+      "start": 48.0,
+      "dur": 2.15
+    },
+    {
+      "template": "frase",
+      "params": {
+        "lineas": [
+          {
+            "texto": "ZIZI es la gente",
+            "size": 176,
+            "fuente": "display",
+            "t": 0,
+            "mayus": true,
+            "punto": true
+          },
+          {
+            "texto": "Construimos cultura de trabajo",
+            "size": 58,
+            "fuente": "texto",
+            "t": 2.0,
+            "peso": 300
+          }
+        ],
+        "dur": 4.2,
+        "acento": "#FDB913",
+        "align": "left",
+        "x": 150,
+        "y": 520
+      },
+      "start": 50.25,
+      "dur": 4.2
+    }
+  ],
+  "audio": {
+    "vo": {
+      "src": "media/audio/vo_short.wav",
+      "start": 0.0,
+      "gain_db": 0
+    },
+    "music": {
+      "src": "media/music/glaciers.wav",
+      "in": 4.0,
+      "gain_db": -8,
+      "fade_in": 1.5,
+      "fade_out": 1.8,
+      "end": 58.9
+    },
+    "duck_music_under_vo": true,
+    "duck": {
+      "threshold": 0.02,
+      "ratio": 3.0,
+      "attack": 120,
+      "release": 900
+    },
+    "sfx": []
+  },
+  "loudness": {
+    "I": -14,
+    "TP": -1,
+    "LRA": 11
+  },
+  "encode": {
+    "crf": 16,
+    "preset": "slow",
+    "maxrate": "30M"
+  }
+}
