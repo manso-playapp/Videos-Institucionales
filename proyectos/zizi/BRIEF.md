@@ -87,3 +87,7 @@ Javier mandó una mezcla nueva (`media/audio/mezcla_javier_v2.wav`, música ~2 d
 En Drive `Final`: Emocional 1080p v4 y Dinámica 1080p v2 (16:9) + Emocional y Dinámica Vertical 1080x1920 v1 (9:16, sin subtítulos: al estudio no le gustaron; se reactivan con `ZIZI_SUBS=1`).
 Vertical: foco de recorte por toma en `FOCO` y planos de dos personas sobre fondo desenfocado (`BLUR`) en `build_edl.py`.
 Pendiente si lo piden: pantalla LED (falta la resolución), short < 60 s, master 4K.
+
+## 3-12: short vertical para YouTube
+En Drive `Final`: `ZIZI_Short_Vertical_1080x1920_v1.mp4` (59 s, derivado de la dinámica con tres frases menos: `tools_local/build_short.py`, `ZIZI_VERSION=short`)
+y `ZIZI_Short_Vertical_1080x1920_SoloMusica_v1.mp4` (mismo video, sin locución, solo música).
